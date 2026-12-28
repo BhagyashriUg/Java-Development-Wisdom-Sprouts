@@ -1,0 +1,47 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>My Calculator</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css"
+        rel="stylesheet">
+</head>
+
+<body class="bg-light">
+
+    <h1 class="text-center display-4 mt-5">My Calculator</h1>
+
+    <div class="container w-50 bg-white shadow p-4 mt-4 rounded">
+
+        <div class="mb-3">
+            <label class="form-label">First Number</label>
+            <input type="number" class="form-control" id="num1" placeholder="Enter first number">
+        </div>
+
+        <div class="mb-3">
+            <label class="form-label">Second Number</label>
+            <input type="number" class="form-control" id="num2" placeholder="Enter second number">
+        </div>
+
+        <div class="d-flex gap-2 flex-wrap">
+            <button class="btn btn-success" id="add">+</button>
+            <button class="btn btn-danger" id="sub">-</button>
+            <button class="btn btn-primary" id="mul">×</button>
+            <button class="btn btn-warning" id="div">÷</button>
+        </div>
+
+        <hr>
+
+        <h4 class="text-center">Result: <span id="result">0</span></h4>
+
+        <button class="btn btn-secondary w-100 mt-3" id="clear">Clear</button>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
